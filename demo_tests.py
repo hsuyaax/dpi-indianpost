@@ -261,7 +261,7 @@ def main():
         print(f"   Server not responding: {e}")
         print("   Make sure the server is running on http://127.0.0.1:8000")
         print("\n   To start the server, run:")
-        print("   uvicorn app.main_new:app --host 127.0.0.1 --port 8000")
+        print("   uvicorn app.main:app --host 127.0.0.1 --port 8000")
         return
     
     # Run test cases
